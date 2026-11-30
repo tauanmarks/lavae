@@ -1,0 +1,44 @@
+{
+ "ciclo": "2026-12-01-filtro-de-fiapos",
+ "conta": "lavae",
+ "formato": "imagem",
+ "marca": "espuma",
+ "origem": "canva",
+ "pauta": "Você sabia? Filtro de fiapos limpo deixa a secagem melhor (curiosidade/cuidado ao secar)",
+ "fontes_fatos": [
+  "Fiapos no filtro bloqueiam o ar quente e superaquecem a secadora; limpar o filtro antes ou depois de cada carga: pesquisa.md (CPSC 5022)",
+  "Roupa úmida no fim do ciclo / secagem mais demorada pode ser sinal de filtro entupido: pesquisa.md (CPSC 5022, Catraca Livre)",
+  "Na Lavaê: limpar o filtro antes de secar, escolher a temperatura, secagem de 45 min, endereço e horário: fatos-lavae.md"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "pilula": "você sabia?",
+   "titulo": "Filtro limpo, secagem melhor",
+   "texto": "limpe antes de secar"
+  }
+ ],
+ "legenda": "Sabia que um filtro cheio de fiapos atrapalha a secagem? 🫧\n\nA cada secagem, a roupa solta fiapos que ficam presos no filtro. Quando ele está coberto:\n\n🌬️ O ar quente passa com dificuldade e a secadora esquenta mais do que deveria\n⏳ A roupa pode sair ainda úmida no fim do ciclo\n🧺 Por isso a recomendação é limpar o filtro antes ou depois de cada secagem\n\nAqui na Lavaê esse cuidado já faz parte do passo a passo: antes de secar, limpe o filtro de fiapos da secadora e escolha a temperatura. Leva poucos segundos e sua roupa seca melhor nos 45 minutos de secagem 💙\n\n📍 Edifício Dom Center – Rua do Aririzal / Av. São Luís Rei de França\n🕕 Todos os dias, das 6h30 à meia-noite\n\nSalve para lembrar 💙",
+ "hashtags": [
+  "#lavanderia",
+  "#lavanderiaselfservice",
+  "#dicasdelavagem",
+  "#roupalimpa",
+  "#cuidadoscomaroupa",
+  "#secadora",
+  "#saoluis",
+  "#saoluisma",
+  "#lavanderiasaoluis",
+  "#lavae"
+ ],
+ "rotulo_ia": false,
+ "agendar_para": "2026-12-01T11:00",
+ "story_chamada": "story/chamada.jpg",
+ "automatico": true,
+ "canva": {
+  "feed": "DAHcbynKRA8",
+  "story": "DAHcb0uTyB8",
+  "modelo": "DAHbdymvpHc"
+ },
+ "pendencias": []
+}
