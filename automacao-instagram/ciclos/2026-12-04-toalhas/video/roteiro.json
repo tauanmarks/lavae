@@ -1,0 +1,26 @@
+{
+ "paginas": [
+  {"tipo": "capa", "fala": "Sua toalha anda áspera ou com um cheirinho estranho? Veja quatro cuidados simples.",
+   "selo": "dica lavaê",
+   "titulo": [{"texto": "Toalha macia", "gatilho": "áspera"}, {"texto": "e sem cheiro", "destaque": true, "gatilho": "cheirinho"}],
+   "subtitulo": {"texto": "4 cuidados simples", "gatilho": "cuidados"}},
+  {"tipo": "dica", "fala": "Primeiro: o ideal é lavar a toalha de banho, ou trocar por uma limpa, pelo menos uma vez por semana.",
+   "titulo": [{"texto": "Lave toda", "gatilho": "lavar"}, {"texto": "semana", "destaque": true, "gatilho": "semana"}],
+   "blocos": [{"tipo": "apoio", "texto": "ou troque por uma limpa", "gatilho": "trocar"}]},
+  {"tipo": "dica", "fala": "Entre um banho e outro, pendure aberta e esticada, não no gancho. Úmida e embolada, ela junta germes.",
+   "titulo": [{"texto": "Seque bem", "gatilho": "pendure"}, {"texto": "entre os usos", "destaque": true, "gatilho": "banho"}],
+   "blocos": [{"tipo": "check", "texto": "aberta", "gatilho": "aberta"},
+              {"tipo": "check", "texto": "esticada", "gatilho": "esticada"},
+              {"tipo": "selo", "texto": "no gancho, não", "gatilho": "gancho"}]},
+  {"tipo": "dica", "fala": "Cheiro ruim é um aviso: sinal de bactérias ou mofo no tecido. Hora de lavar e secar por completo.",
+   "titulo": [{"texto": "Cheiro ruim", "gatilho": "ruim"}, {"texto": "é um aviso", "destaque": true, "gatilho": "aviso"}],
+   "blocos": [{"tipo": "selo", "texto": "bactérias", "gatilho": "bactérias"},
+              {"tipo": "selo", "texto": "mofo", "destaque": true, "gatilho": "mofo"},
+              {"tipo": "apoio", "texto": "Lave e seque por completo.", "gatilho": "completo"}]},
+  {"tipo": "dica", "fala": "Excesso de sabão e amaciante deixa resíduo nas fibras, e a toalha absorve menos. Na Lavaê, a dosagem é automática.",
+   "titulo": [{"texto": "Produto na", "gatilho": "excesso"}, {"texto": "medida certa", "destaque": true, "gatilho": "resíduo"}],
+   "blocos": [{"tipo": "apoio", "texto": "Excesso deixa a toalha menos absorvente.", "gatilho": "absorve"},
+              {"tipo": "check", "texto": "Na Lavaê: dosagem automática", "gatilho": "dosagem"}]},
+  {"tipo": "final"}
+ ]
+}

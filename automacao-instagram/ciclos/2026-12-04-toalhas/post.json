@@ -1,0 +1,31 @@
+{
+ "ciclo": "2026-12-04-toalhas",
+ "conta": "lavae",
+ "formato": "carrossel",
+ "marca": "espuma",
+ "origem": "canva",
+ "pauta": "Toalha macia e sem cheiro: 4 cuidados simples com a toalha de banho (passo a passo / cuidado)",
+ "fontes_fatos": [
+  "Lavar a toalha de banho (ou trocar por uma limpa) pelo menos uma vez por semana: pesquisa.md (Cleveland Clinic)",
+  "Pendurar aberta e esticada, não no gancho, para secar entre os usos; toalha úmida favorece germes: pesquisa.md (Cleveland Clinic)",
+  "Cheiro estranho = bactérias e/ou mofo no tecido: pesquisa.md (Cleveland Clinic)",
+  "Excesso de sabão e amaciante deixa resíduo nas fibras e reduz a absorção: pesquisa.md (Catraca Livre, O Povo, Cleveland Clinic)",
+  "Dosagem automática de Omo e Comfort, lavar 30 min, secar 45 min (~1h15), endereço e horário: fatos-lavae.md"
+ ],
+ "slides": [
+  {"tipo": "capa", "pilula": "dica lavaê", "titulo": "Toalha macia e sem cheiro", "texto": "4 cuidados simples"},
+  {"tipo": "dica", "n": 1, "titulo": "Lave toda semana", "texto": "Toalha de banho: o ideal é lavar, ou trocar por uma limpa, pelo menos uma vez por semana."},
+  {"tipo": "dica", "n": 2, "titulo": "Seque bem entre os usos", "texto": "Pendure aberta e esticada, não no gancho. Toalha úmida e embolada é onde os germes se multiplicam."},
+  {"tipo": "dica", "n": 3, "titulo": "Cheiro ruim é um aviso", "texto": "Cheiro estranho na toalha é sinal de bactérias ou mofo no tecido. Hora de lavar e secar por completo."},
+  {"tipo": "dica", "n": 4, "titulo": "Produto na medida certa", "texto": "Excesso de sabão e amaciante deixa resíduo nas fibras e a toalha absorve menos. Na Lavaê, a dosagem é automática."},
+  {"tipo": "final", "frase": "lavar ficou fácil!", "chamada": "Salve este post e compartilhe 💙", "rodape": "📍 Edifício Dom Center · Rua do Aririzal / Av. São Luís Rei de França · todos os dias, 6h30 à meia-noite"}
+ ],
+ "legenda": "Sua toalha anda áspera ou com cheirinho estranho? 🛁\n\n4 cuidados simples para ela continuar macia e sem cheiro:\n\n🗓️ Lave toda semana: o ideal é lavar a toalha de banho, ou trocar por uma limpa, pelo menos uma vez por semana\n🌬️ Seque bem entre os usos: pendure aberta e esticada, não no gancho. Toalha úmida e embolada é onde os germes se multiplicam\n👃 Cheiro ruim é um aviso: é sinal de bactérias ou mofo no tecido. Hora de lavar e secar por completo\n🧴 Produto na medida certa: excesso de sabão e amaciante deixa resíduo nas fibras, e a toalha absorve menos\n\nNa Lavaê, o Omo e o Comfort entram com dosagem automática, na dose certa. São 30 min para lavar e 45 min para secar: em cerca de 1h15 as toalhas saem limpas e sequinhas, e você não precisa trazer nada além da roupa.\n\n📍 Edifício Dom Center – Rua do Aririzal / Av. São Luís Rei de França\n🕕 Todos os dias, das 6h30 à meia-noite\n\nSalve para lembrar 💙",
+ "hashtags": ["#lavanderia", "#lavanderiaselfservice", "#dicasdelavagem", "#roupalimpa", "#cuidadoscomaroupa", "#toalhas", "#saoluis", "#saoluisma", "#lavanderiasaoluis", "#lavae"],
+ "rotulo_ia": false,
+ "agendar_para": "2026-12-04T11:00",
+ "story_chamada": "story/chamada.jpg",
+ "automatico": true,
+ "canva": {"feed": "DAHct6alQOk", "story": "DAHct9ACJuE", "modelo": "DAHbdymvpHc"},
+ "pendencias": []
+}
