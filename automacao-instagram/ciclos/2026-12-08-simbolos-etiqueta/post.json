@@ -1,0 +1,31 @@
+{
+ "ciclo": "2026-12-08-simbolos-etiqueta",
+ "conta": "lavae",
+ "formato": "carrossel",
+ "marca": "espuma",
+ "origem": "canva",
+ "pauta": "Você sabia? O que diz a etiqueta da roupa: 4 sinais importantes (bacia, traço, quadrado com círculo, X) — guia rápido",
+ "fontes_fatos": [
+  "Bacia = lavagem; número dentro = temperatura máxima da água; mão dentro = lavar à mão: pesquisa.md (Correio Braziliense, Which?)",
+  "Traço embaixo da bacia = ciclo mais suave; dois traços = cuidado ainda maior: pesquisa.md (Correio Braziliense)",
+  "Círculo dentro do quadrado = secadora; mais pontos = mais calor: pesquisa.md (Correio Braziliense, Which?)",
+  "Símbolo riscado com X = não fazer; bacia com X = não lavar na água: pesquisa.md (Correio Braziliense, Which?)",
+  "Ciclo delicadas na lavadora, temperatura escolhida na secadora, endereço e horário: fatos-lavae.md"
+ ],
+ "slides": [
+  {"tipo": "capa", "pilula": "você sabia?", "titulo": "O que diz a etiqueta da roupa", "texto": "4 sinais importantes"},
+  {"tipo": "dica", "n": 1, "titulo": "Bacia: a lavagem", "texto": "O número dentro é a temperatura máxima da água. Uma mão dentro da bacia pede lavagem à mão."},
+  {"tipo": "dica", "n": 2, "titulo": "Traço embaixo: mais suave", "texto": "Um traço embaixo da bacia pede ciclo mais suave; dois traços, cuidado ainda maior. Na Lavaê, use o ciclo delicadas."},
+  {"tipo": "dica", "n": 3, "titulo": "Quadrado com círculo: secadora", "texto": "A peça pode ir à secadora. Quanto mais pontos no círculo, mais calor ela aguenta. Na Lavaê, você escolhe a temperatura."},
+  {"tipo": "dica", "n": 4, "titulo": "Símbolo com X: não faça", "texto": "Símbolo riscado com X quer dizer: não faça. Bacia com X, por exemplo, é peça que não deve ser lavada na água."},
+  {"tipo": "final", "frase": "lavar ficou fácil!", "chamada": "Salve este post e compartilhe 💙", "rodape": "📍 Edifício Dom Center · Rua do Aririzal / Av. São Luís Rei de França · todos os dias, 6h30 à meia-noite"}
+ ],
+ "legenda": "Já ficou na dúvida olhando aqueles desenhos da etiqueta? 🏷️\n\nEles seguem um padrão internacional e contam como cuidar da peça. 4 sinais que ajudam muito na hora de lavar:\n\n🫧 Bacia: é a lavagem. O número dentro é a temperatura máxima da água; uma mão dentro pede lavagem à mão\n〰️ Traço embaixo da bacia: ciclo mais suave. Dois traços pedem cuidado ainda maior\n🔲 Quadrado com círculo: pode ir à secadora. Quanto mais pontos, mais calor a peça aguenta\n❌ Símbolo riscado com X: não faça. Bacia com X é peça que não deve ser lavada na água\n\nNa Lavaê, a lavadora tem ciclo normal e delicadas, e na secadora você escolhe a temperatura. Olhou a etiqueta, escolheu o ciclo, e pronto.\n\n📍 Edifício Dom Center – Rua do Aririzal / Av. São Luís Rei de França\n🕕 Todos os dias, das 6h30 à meia-noite\n\nSalve para lembrar 💙",
+ "hashtags": ["#lavanderia", "#lavanderiaselfservice", "#dicasdelavagem", "#roupalimpa", "#cuidadoscomaroupa", "#etiquetaderoupa", "#saoluis", "#saoluisma", "#lavanderiasaoluis", "#lavae"],
+ "rotulo_ia": false,
+ "agendar_para": "2026-12-08T11:00",
+ "story_chamada": "story/chamada.jpg",
+ "automatico": true,
+ "canva": {"feed": "DAHdF50t9QE", "story": "DAHdF761coM", "modelo": "DAHbdymvpHc"},
+ "pendencias": []
+}
