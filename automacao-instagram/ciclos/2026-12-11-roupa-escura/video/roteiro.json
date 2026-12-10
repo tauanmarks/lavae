@@ -1,0 +1,23 @@
+{
+ "paginas": [
+  {"tipo": "capa", "fala": "Aquela camiseta preta já está ficando acinzentada? Veja quatro cuidados simples para a roupa escura não desbotar.",
+   "selo": "dica lavaê",
+   "titulo": [{"texto": "Roupa escura", "gatilho": "preta"}, {"texto": "sem desbotar", "destaque": true, "gatilho": "desbotar"}],
+   "subtitulo": {"texto": "4 cuidados simples", "gatilho": "cuidados"}},
+  {"tipo": "dica", "fala": "Primeiro: vire do avesso. O lado de fora sofre menos atrito com o tambor e perde menos cor.",
+   "titulo": [{"texto": "Vire do", "gatilho": "vire"}, {"texto": "avesso", "destaque": true, "gatilho": "avesso"}],
+   "blocos": [{"tipo": "apoio", "texto": "Menos atrito, menos cor perdida.", "gatilho": "atrito"}]},
+  {"tipo": "dica", "fala": "Depois, lave as escuras juntas, com cores parecidas. Assim, menos tinta passa para as roupas claras.",
+   "titulo": [{"texto": "Escuras com", "gatilho": "juntas"}, {"texto": "escuras", "destaque": true, "gatilho": "parecidas"}],
+   "blocos": [{"tipo": "selo", "texto": "menos tinta", "gatilho": "tinta"},
+              {"tipo": "selo", "texto": "claras protegidas", "destaque": true, "gatilho": "claras"}]},
+  {"tipo": "dica", "fala": "Um ciclo mais suave também ajuda a proteger a cor. Na Lavaê, escolha o ciclo delicadas.",
+   "titulo": [{"texto": "Ciclo mais", "gatilho": "ciclo"}, {"texto": "suave", "destaque": true, "gatilho": "suave"}],
+   "blocos": [{"tipo": "check", "texto": "Na Lavaê: delicadas", "gatilho": "delicadas"}]},
+  {"tipo": "dica", "fala": "E calor com moderação: sol forte e temperatura alta desgastam as fibras. Na secadora, escolha a temperatura certa para o tecido.",
+   "titulo": [{"texto": "Calor com", "gatilho": "calor"}, {"texto": "moderação", "destaque": true, "gatilho": "moderação"}],
+   "blocos": [{"tipo": "apoio", "texto": "Sol forte e calor alto desgastam as fibras.", "gatilho": "fibras"},
+              {"tipo": "check", "texto": "Temperatura certa", "gatilho": "secadora"}]},
+  {"tipo": "final"}
+ ]
+}
