@@ -1,0 +1,31 @@
+{
+ "ciclo": "2026-12-11-roupa-escura",
+ "conta": "lavae",
+ "formato": "carrossel",
+ "marca": "espuma",
+ "origem": "canva",
+ "pauta": "Roupa escura sem desbotar: 4 cuidados simples (avesso, escuras juntas, ciclo suave, calor com moderação) — dica prática",
+ "fontes_fatos": [
+  "Lavar do avesso reduz o atrito no lado de fora e a perda de cor: pesquisa.md (Correio Braziliense, Irish Times)",
+  "Lavar escuras junto com cores escuras semelhantes reduz a transferência de pigmento: pesquisa.md (Correio Braziliense)",
+  "Ciclo suave/delicado ajuda a preservar peças escuras: pesquisa.md (Irish Times, Whirlpool)",
+  "Sol direto prolongado e temperatura alta na secadora desgastam as fibras; escolher temperatura compatível com o tecido: pesquisa.md (Correio Braziliense, Irish Times)",
+  "Ciclo delicadas na lavadora, temperatura escolhida na secadora, endereço e horário: fatos-lavae.md"
+ ],
+ "slides": [
+  {"tipo": "capa", "pilula": "dica lavaê", "titulo": "Roupa escura sem desbotar", "texto": "4 cuidados simples"},
+  {"tipo": "dica", "n": 1, "titulo": "Vire do avesso", "texto": "O lado de fora sofre menos atrito com o tambor e perde menos cor. Vale para camisetas, calças e jeans."},
+  {"tipo": "dica", "n": 2, "titulo": "Escuras com escuras", "texto": "Lave as peças escuras juntas, com cores parecidas. Assim, menos tinta passa para as roupas claras."},
+  {"tipo": "dica", "n": 3, "titulo": "Ciclo mais suave", "texto": "Um ciclo suave ajuda a proteger a cor das peças escuras. Na Lavaê, escolha o ciclo delicadas na lavadora."},
+  {"tipo": "dica", "n": 4, "titulo": "Calor com moderação", "texto": "Sol forte e calor alto desgastam as fibras. Na Lavaê, escolha na secadora uma temperatura que combine com o tecido."},
+  {"tipo": "final", "frase": "lavar ficou fácil!", "chamada": "Salve este post e compartilhe 💙", "rodape": "📍 Edifício Dom Center · Rua do Aririzal / Av. São Luís Rei de França · todos os dias, 6h30 à meia-noite"}
+ ],
+ "legenda": "Aquela camiseta preta já está ficando acinzentada? 🖤\n\n4 cuidados simples para a roupa escura durar mais com a cor viva:\n\n🔄 Vire do avesso: o lado de fora sofre menos atrito com o tambor e perde menos cor. Vale para camisetas, calças e jeans\n🧺 Escuras com escuras: lave as peças escuras juntas, com cores parecidas, e menos tinta passa para as claras\n🌀 Ciclo mais suave: menos agitação ajuda a proteger a cor. Na Lavaê, use o ciclo delicadas\n🌡️ Calor com moderação: sol forte e temperatura alta desgastam as fibras. Na secadora da Lavaê, você escolhe a temperatura que combina com o tecido\n\nNa dúvida, a etiqueta da peça sempre ajuda a decidir. 😉\n\n📍 Edifício Dom Center – Rua do Aririzal / Av. São Luís Rei de França\n🕕 Todos os dias, das 6h30 à meia-noite\n\nSalve para lembrar 💙",
+ "hashtags": ["#lavanderia", "#lavanderiaselfservice", "#dicasdelavagem", "#roupalimpa", "#cuidadoscomaroupa", "#roupapreta", "#saoluis", "#saoluisma", "#lavanderiasaoluis", "#lavae"],
+ "rotulo_ia": false,
+ "agendar_para": "2026-12-11T11:00",
+ "story_chamada": "story/chamada.jpg",
+ "automatico": true,
+ "canva": {"feed": "DAHdXzfE-5M", "story": "DAHdX8wRYV4", "modelo": "DAHbdymvpHc"},
+ "pendencias": []
+}

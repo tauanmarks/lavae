@@ -1,9 +1,9 @@
 {
  "status": "aprovado",
  "por": "rotina automática (autorizada por tauanmarks em 18/11/2026)",
- "em": "2026-12-10T20:12:08",
- "impressao_digital": "36840848a985156f1b5a242df918005c00f3cd39f072e88b8c951d9b6b5c8a42",
- "midias": 6,
- "formato": "carrossel",
- "obs": ""
+ "em": "2026-12-10T23:14:18",
+ "impressao_digital": "99057fc0e2f951dd397410f34c97ee39b3f308dbdccaec43172af5ea4bea878d",
+ "midias": 1,
+ "formato": "reel",
+ "obs": "vídeo de sexta gerado e conferido por gerar_video.py"
 }
