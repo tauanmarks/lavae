@@ -28,7 +28,7 @@ CICLOS = AUTO / "ciclos"
 ZEROS = "0" * 40
 FUSO = timezone(timedelta(hours=-3))  # São Luís, sem horário de verão
 ESPERA_MAX = timedelta(minutes=30)    # o cron roda um pouco antes da hora e espera
-ATRASO_MAX = timedelta(hours=10)      # agendado que passou disso não sai sozinho (avisa)
+ATRASO_MAX = timedelta(hours=3)       # 11h + 3h: depois das 14h não sai sozinho (o cron do GitHub atrasa até 16h)
 
 
 def agora():
