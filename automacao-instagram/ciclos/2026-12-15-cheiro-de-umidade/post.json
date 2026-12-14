@@ -1,0 +1,77 @@
+{
+ "ciclo": "2026-12-15-cheiro-de-umidade",
+ "conta": "lavae",
+ "formato": "carrossel",
+ "marca": "espuma",
+ "origem": "canva",
+ "pauta": "Roupa sem cheiro de umidade: 4 cuidados simples (tirar logo da máquina, não lotar, secar por completo, armário arejado) — dica prática",
+ "fontes_fatos": [
+  "Roupa molhada parada na máquina depois do ciclo pode originar o cheiro: pesquisa.md (Correio Braziliense, Whirlpool)",
+  "Não sobrecarregar a máquina, deixar a água e o sabão circularem: pesquisa.md (Correio Braziliense)",
+  "Secar por completo; guardar úmida faz o odor voltar: pesquisa.md (Correio Braziliense)",
+  "Armário: só roupa seca, espaço entre as peças, abrir as portas: pesquisa.md (Correio Braziliense, guarda-roupa)",
+  "Se já pegou o cheiro, lavar de novo: pesquisa.md (Correio Braziliense)",
+  "Lavagem 30 min, secagem 45 min, temperatura na secadora, endereço e horário: fatos-lavae.md"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "pilula": "dica lavaê",
+   "titulo": "Roupa sem cheiro de umidade",
+   "texto": "4 cuidados simples"
+  },
+  {
+   "tipo": "dica",
+   "n": 1,
+   "titulo": "Tire logo da máquina",
+   "texto": "Roupa molhada parada no tambor começa a cheirar. Na Lavaê, a lavagem leva 30 min: volte a tempo de tirar."
+  },
+  {
+   "tipo": "dica",
+   "n": 2,
+   "titulo": "Não lote a máquina",
+   "texto": "Deixe espaço para a água e o sabão circularem entre as peças. Muita roupa? Divida em duas lavagens."
+  },
+  {
+   "tipo": "dica",
+   "n": 3,
+   "titulo": "Seque por completo",
+   "texto": "Roupa guardada ainda úmida volta a cheirar. Na Lavaê, a secadora leva 45 min e você escolhe a temperatura."
+  },
+  {
+   "tipo": "dica",
+   "n": 4,
+   "titulo": "Armário arejado",
+   "texto": "Guarde só roupa bem seca, deixe espaço entre as peças e abra as portas do armário de vez em quando."
+  },
+  {
+   "tipo": "final",
+   "frase": "lavar ficou fácil!",
+   "chamada": "Salve este post e compartilhe 💙",
+   "rodape": "📍 Edifício Dom Center · Rua do Aririzal / Av. São Luís Rei de França · todos os dias, 6h30 à meia-noite"
+  }
+ ],
+ "legenda": "Sabe aquele cheirinho de guardado que aparece mesmo na roupa lavada? 🫧\n\nQuase sempre o culpado é a umidade. 4 cuidados simples para evitar:\n\n⏱️ Tire logo da máquina: roupa molhada parada no tambor começa a cheirar. Na Lavaê, a lavagem leva 30 min, então dá para se programar e voltar na hora\n🧺 Não lote a máquina: deixe espaço para a água e o sabão circularem entre as peças\n🌀 Seque por completo: roupa guardada ainda úmida volta a cheirar. Na Lavaê, a secadora leva 45 min e você escolhe a temperatura\n🚪 Armário arejado: guarde só roupa bem seca, deixe espaço entre as peças e abra as portas de vez em quando\n\nSe a peça já pegou o cheiro, o mais garantido é lavar de novo e secar bem. 😉\n\n📍 Edifício Dom Center – Rua do Aririzal / Av. São Luís Rei de França\n🕕 Todos os dias, das 6h30 à meia-noite\n\nSalve para lembrar 💙",
+ "hashtags": [
+  "#lavanderia",
+  "#lavanderiaselfservice",
+  "#dicasdelavagem",
+  "#roupalimpa",
+  "#cuidadoscomaroupa",
+  "#roupacheirosa",
+  "#saoluis",
+  "#saoluisma",
+  "#lavanderiasaoluis",
+  "#lavae"
+ ],
+ "rotulo_ia": false,
+ "agendar_para": "2026-12-15T11:00",
+ "story_chamada": "story/chamada.jpg",
+ "automatico": true,
+ "canva": {
+  "feed": "DAHdvwpp3RE",
+  "story": "DAHdv_mTrH4",
+  "modelo": "DAHbdymvpHc"
+ },
+ "pendencias": []
+}
