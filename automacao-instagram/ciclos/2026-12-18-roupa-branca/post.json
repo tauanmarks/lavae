@@ -1,7 +1,7 @@
 {
  "ciclo": "2026-12-18-roupa-branca",
  "conta": "lavae",
- "formato": "carrossel",
+ "formato": "reel",
  "marca": "espuma",
  "origem": "canva",
  "pauta": "Roupa branca sem amarelar: 4 cuidados simples (brancas separadas, mancha tratada logo, conferir antes de secar, guardar bem seca) — dica prática de fim de ano",
@@ -14,19 +14,72 @@
   "Dosagem automática de Omo e Comfort, secagem de 45 min, endereço e horário: fatos-lavae.md"
  ],
  "slides": [
-  {"tipo": "capa", "pilula": "dica lavaê", "titulo": "Roupa branca sem amarelar", "texto": "4 cuidados simples"},
-  {"tipo": "dica", "n": 1, "titulo": "Brancas separadas", "texto": "Até peças claras soltam cor. Lave as brancas sozinhas, sem coloridas, e o branco não muda de tom."},
-  {"tipo": "dica", "n": 2, "titulo": "Mancha tratada logo", "texto": "Quanto antes, mais fácil sai. Aplique o removedor só na área marcada e depois lave normalmente."},
-  {"tipo": "dica", "n": 3, "titulo": "Confira antes de secar", "texto": "O calor da secadora pode fixar a mancha. Se ela ainda estiver lá, trate de novo antes de secar."},
-  {"tipo": "dica", "n": 4, "titulo": "Guarde bem seca", "texto": "Úmida ou suja, a roupa amarela na gaveta. Seque bem (na Lavaê, 45 min) e guarde em lugar arejado."},
-  {"tipo": "final", "frase": "lavar ficou fácil!", "chamada": "Salve este post e compartilhe 💙", "rodape": "📍 Edifício Dom Center · Rua do Aririzal / Av. São Luís Rei de França · todos os dias, 6h30 à meia-noite"}
+  {
+   "tipo": "capa",
+   "pilula": "dica lavaê",
+   "titulo": "Roupa branca sem amarelar",
+   "texto": "4 cuidados simples"
+  },
+  {
+   "tipo": "dica",
+   "n": 1,
+   "titulo": "Brancas separadas",
+   "texto": "Até peças claras soltam cor. Lave as brancas sozinhas, sem coloridas, e o branco não muda de tom."
+  },
+  {
+   "tipo": "dica",
+   "n": 2,
+   "titulo": "Mancha tratada logo",
+   "texto": "Quanto antes, mais fácil sai. Aplique o removedor só na área marcada e depois lave normalmente."
+  },
+  {
+   "tipo": "dica",
+   "n": 3,
+   "titulo": "Confira antes de secar",
+   "texto": "O calor da secadora pode fixar a mancha. Se ela ainda estiver lá, trate de novo antes de secar."
+  },
+  {
+   "tipo": "dica",
+   "n": 4,
+   "titulo": "Guarde bem seca",
+   "texto": "Úmida ou suja, a roupa amarela na gaveta. Seque bem (na Lavaê, 45 min) e guarde em lugar arejado."
+  },
+  {
+   "tipo": "final",
+   "frase": "lavar ficou fácil!",
+   "chamada": "Salve este post e compartilhe 💙",
+   "rodape": "📍 Edifício Dom Center · Rua do Aririzal / Av. São Luís Rei de França · todos os dias, 6h30 à meia-noite"
+  }
  ],
  "legenda": "A roupa branca do Réveillon já está separada? 🤍\n\n4 cuidados simples para o branco não amarelar:\n\n🧺 Brancas separadas: até peças claras soltam cor. Lave as brancas sozinhas, sem coloridas\n🧴 Mancha tratada logo: quanto antes, mais fácil sai. Aplique o removedor só na área marcada e depois lave\n🔎 Confira antes de secar: o calor da secadora pode fixar a mancha. Se ela ainda estiver lá, trate de novo\n🌬️ Guarde bem seca: roupa úmida ou suja amarela na gaveta. Guarde em lugar seco e arejado\n\nE sabão demais também deixa resíduo no tecido. Na Lavaê, o Omo e o Comfort entram com dosagem automática, e a secagem leva 45 minutos. 😉\n\n📍 Edifício Dom Center – Rua do Aririzal / Av. São Luís Rei de França\n🕕 Todos os dias, das 6h30 à meia-noite\n\nSalve para lembrar 💙",
- "hashtags": ["#lavanderia", "#lavanderiaselfservice", "#dicasdelavagem", "#roupalimpa", "#cuidadoscomaroupa", "#roupabranca", "#saoluis", "#saoluisma", "#lavanderiasaoluis", "#lavae"],
+ "hashtags": [
+  "#lavanderia",
+  "#lavanderiaselfservice",
+  "#dicasdelavagem",
+  "#roupalimpa",
+  "#cuidadoscomaroupa",
+  "#roupabranca",
+  "#saoluis",
+  "#saoluisma",
+  "#lavanderiasaoluis",
+  "#lavae"
+ ],
  "rotulo_ia": false,
  "agendar_para": "2026-12-18T11:00",
  "story_chamada": "story/chamada.jpg",
  "automatico": true,
- "canva": {"feed": "DAHeB65HTYU", "story": "DAHeB9-Hv20", "modelo": "DAHbdymvpHc"},
- "pendencias": []
+ "canva": {
+  "feed": "DAHeB65HTYU",
+  "story": "DAHeB9-Hv20",
+  "modelo": "DAHbdymvpHc"
+ },
+ "pendencias": [],
+ "video": "video.mp4",
+ "capa_ms": 6342,
+ "video_auto": {
+  "gerado_em": "2026-12-17T20:16:32-03:00",
+  "roteiro": "video/roteiro.json",
+  "duracao": 41.253,
+  "reserva": "post-carrossel.json (carrossel do Canva)"
+ }
 }
