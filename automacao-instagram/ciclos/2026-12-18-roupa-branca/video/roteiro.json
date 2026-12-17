@@ -1,0 +1,23 @@
+{
+ "paginas": [
+  {"tipo": "capa", "fala": "A roupa branca do Réveillon já está separada? Veja quatro cuidados simples para o branco não amarelar.",
+   "selo": "dica lavaê",
+   "titulo": [{"texto": "Roupa branca", "gatilho": "branca"}, {"texto": "sem amarelar", "destaque": true, "gatilho": "amarelar"}],
+   "subtitulo": {"texto": "4 cuidados simples", "gatilho": "cuidados"}},
+  {"tipo": "dica", "fala": "Primeiro: lave as brancas separadas. Até peças claras soltam cor e mudam o tom do branco.",
+   "titulo": [{"texto": "Brancas", "gatilho": "brancas"}, {"texto": "separadas", "destaque": true, "gatilho": "separadas"}],
+   "blocos": [{"tipo": "apoio", "texto": "Até peças claras soltam cor.", "gatilho": "claras"}]},
+  {"tipo": "dica", "fala": "Viu uma mancha? Trate logo. Quanto antes, mais fácil ela sai. Use o removedor só na área marcada.",
+   "titulo": [{"texto": "Mancha", "gatilho": "mancha"}, {"texto": "tratada logo", "destaque": true, "gatilho": "trate"}],
+   "blocos": [{"tipo": "selo", "texto": "quanto antes", "gatilho": "antes"},
+              {"tipo": "selo", "texto": "mais fácil sai", "destaque": true, "gatilho": "fácil"}]},
+  {"tipo": "dica", "fala": "E confira antes de secar: o calor da secadora pode fixar a mancha na roupa.",
+   "titulo": [{"texto": "Confira antes", "gatilho": "confira"}, {"texto": "de secar", "destaque": true, "gatilho": "secar"}],
+   "blocos": [{"tipo": "apoio", "texto": "O calor pode fixar a mancha.", "gatilho": "calor"}]},
+  {"tipo": "dica", "fala": "Por último, guarde bem seca, em lugar arejado. Na Lavaê, a secagem leva quarenta e cinco minutos.",
+   "titulo": [{"texto": "Guarde", "gatilho": "guarde"}, {"texto": "bem seca", "destaque": true, "gatilho": "seca"}],
+   "blocos": [{"tipo": "check", "texto": "Lugar arejado", "gatilho": "arejado"},
+              {"tipo": "check", "texto": "Na Lavaê: secar 45 min", "gatilho": "quarenta"}]},
+  {"tipo": "final"}
+ ]
+}
