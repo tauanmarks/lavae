@@ -1,0 +1,76 @@
+{
+ "ciclo": "2026-12-22-roupa-de-festa",
+ "conta": "lavae",
+ "formato": "carrossel",
+ "marca": "espuma",
+ "origem": "canva",
+ "pauta": "Roupa de festa sem estragar: 4 cuidados com peças delicadas (etiqueta, fechar e virar do avesso, saquinho de lavagem, ciclo delicadas) — dica prática de fim de ano",
+ "fontes_fatos": [
+  "A etiqueta diz se a peça pode ir à máquina; lavagem a seco/à mão: pesquisa.md (Siemens, Correio Braziliense)",
+  "Fechar zíperes e botões e virar do avesso protege bordados, pedrarias e estampas: pesquisa.md (Electrolux)",
+  "Saquinho protetor separa peças frágeis; não encher até o limite: pesquisa.md (Electrolux, Catraca Livre, Correio Braziliense)",
+  "Peças delicadas no ciclo mais suave: pesquisa.md (Correio Braziliense, Electrolux)",
+  "Lavadora com ciclos normal e delicadas, dosagem automática de Omo e Comfort, endereço e horário: fatos-lavae.md"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "pilula": "dica lavaê",
+   "titulo": "Roupa de festa sem estragar",
+   "texto": "4 cuidados simples"
+  },
+  {
+   "tipo": "dica",
+   "n": 1,
+   "titulo": "Confira a etiqueta",
+   "texto": "Ela diz se a peça pode ir à máquina. Se pede lavagem à mão ou a seco, siga o que a etiqueta indica."
+  },
+  {
+   "tipo": "dica",
+   "n": 2,
+   "titulo": "Feche e vire do avesso",
+   "texto": "Feche zíperes e botões e vire a peça do avesso: isso protege bordados, pedrarias e estampas."
+  },
+  {
+   "tipo": "dica",
+   "n": 3,
+   "titulo": "Use um saquinho de lavagem",
+   "texto": "Ele separa as peças frágeis das mais grossas. Não encha até o limite: a água precisa circular."
+  },
+  {
+   "tipo": "dica",
+   "n": 4,
+   "titulo": "Escolha o ciclo delicadas",
+   "texto": "Lavagem mais suave para tecido fino. Na Lavaê, a lavadora tem os ciclos normal e delicadas."
+  },
+  {
+   "tipo": "final",
+   "frase": "lavar ficou fácil!",
+   "chamada": "Salve este post e compartilhe 💙",
+   "rodape": "📍 Edifício Dom Center · Rua do Aririzal / Av. São Luís Rei de França · todos os dias, 6h30 à meia-noite"
+  }
+ ],
+ "legenda": "A roupa da ceia já pode ir para a lavagem? E a do Réveillon, já está pronta? ✨\n\nRenda, bordado, pedraria e tecido fino pedem um pouco mais de carinho. 4 cuidados simples:\n\n🏷️ Confira a etiqueta: ela diz se a peça pode ir à máquina. Se pede lavagem à mão ou a seco, siga o que ela indica\n🔒 Feche e vire do avesso: zíperes e botões fechados, peça do avesso, e bordados, pedrarias e estampas ficam protegidos\n🧺 Use um saquinho de lavagem: ele separa as peças frágeis das mais grossas. Só não encha até o limite, a água precisa circular\n🫧 Escolha o ciclo delicadas: na Lavaê, a lavadora tem os ciclos normal e delicadas\n\nE o sabão e o amaciante você nem precisa levar: na Lavaê, o Omo e o Comfort entram com dosagem automática. Antes de secar, dê mais uma olhadinha na etiqueta. 😉\n\n📍 Edifício Dom Center – Rua do Aririzal / Av. São Luís Rei de França\n🕕 Todos os dias, das 6h30 à meia-noite\n\nSalve para lembrar 💙",
+ "hashtags": [
+  "#lavanderia",
+  "#lavanderiaselfservice",
+  "#dicasdelavagem",
+  "#roupalimpa",
+  "#cuidadoscomaroupa",
+  "#roupadefesta",
+  "#saoluis",
+  "#saoluisma",
+  "#lavanderiasaoluis",
+  "#lavae"
+ ],
+ "rotulo_ia": false,
+ "agendar_para": "2026-12-22T11:00",
+ "story_chamada": "story/chamada.jpg",
+ "automatico": true,
+ "canva": {
+  "feed": "DAHeZwAnqig",
+  "story": "DAHeZ29-nls",
+  "modelo": "DAHbdymvpHc"
+ },
+ "pendencias": []
+}
