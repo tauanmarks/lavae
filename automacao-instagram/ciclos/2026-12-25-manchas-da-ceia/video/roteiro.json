@@ -1,0 +1,136 @@
+{
+ "paginas": [
+  {
+   "tipo": "capa",
+   "fala": "Sujou a roupa na ceia de Natal? Veja quatro mitos e verdades sobre manchas, para não piorar.",
+   "selo": "você sabia?",
+   "titulo": [
+    {
+     "texto": "Manchas",
+     "gatilho": "manchas"
+    },
+    {
+     "texto": "da ceia",
+     "destaque": true,
+     "gatilho": "ceia"
+    }
+   ],
+   "subtitulo": {
+    "texto": "mito ou verdade?",
+    "gatilho": "mitos"
+   }
+  },
+  {
+   "tipo": "dica",
+   "fala": "Esfregar com força ajuda? É mito. Isso espalha a mancha. Tire o excesso com uma colher e pressione de leve.",
+   "titulo": [
+    {
+     "texto": "Esfregar",
+     "gatilho": "esfregar"
+    },
+    {
+     "texto": "com força?",
+     "destaque": true,
+     "gatilho": "força"
+    }
+   ],
+   "blocos": [
+    {
+     "tipo": "selo",
+     "texto": "mito",
+     "gatilho": "mito"
+    },
+    {
+     "tipo": "apoio",
+     "texto": "Tire o excesso e pressione de leve.",
+     "gatilho": "excesso"
+    }
+   ]
+  },
+  {
+   "tipo": "dica",
+   "fala": "Agir rápido faz diferença? Verdade! Mancha fresca sai com muito mais facilidade.",
+   "titulo": [
+    {
+     "texto": "Agir",
+     "gatilho": "agir"
+    },
+    {
+     "texto": "rápido?",
+     "destaque": true,
+     "gatilho": "rápido"
+    }
+   ],
+   "blocos": [
+    {
+     "tipo": "selo",
+     "texto": "verdade",
+     "destaque": true,
+     "gatilho": "verdade"
+    },
+    {
+     "tipo": "apoio",
+     "texto": "Mancha fresca sai mais fácil.",
+     "gatilho": "fresca"
+    }
+   ]
+  },
+  {
+   "tipo": "dica",
+   "fala": "Água quente tira qualquer mancha? Mito. Em molho, café ou sangue, o calor pode fixar. Comece com água fria.",
+   "titulo": [
+    {
+     "texto": "Água quente",
+     "gatilho": "quente"
+    },
+    {
+     "texto": "tira tudo?",
+     "destaque": true,
+     "gatilho": "qualquer"
+    }
+   ],
+   "blocos": [
+    {
+     "tipo": "selo",
+     "texto": "mito",
+     "gatilho": "mito"
+    },
+    {
+     "tipo": "check",
+     "texto": "Comece com água fria",
+     "gatilho": "fria"
+    }
+   ]
+  },
+  {
+   "tipo": "dica",
+   "fala": "E secar resolve o que sobrou? Também é mito: o calor da secadora pode fixar a mancha. Confira antes de secar.",
+   "titulo": [
+    {
+     "texto": "Secar resolve",
+     "gatilho": "resolve"
+    },
+    {
+     "texto": "o que sobrou?",
+     "destaque": true,
+     "gatilho": "sobrou"
+    }
+   ],
+   "blocos": [
+    {
+     "tipo": "selo",
+     "texto": "mito",
+     "gatilho": "mito"
+    },
+    {
+     "tipo": "check",
+     "texto": "Confira antes de secar",
+     "gatilho": "confira"
+    }
+   ]
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}
