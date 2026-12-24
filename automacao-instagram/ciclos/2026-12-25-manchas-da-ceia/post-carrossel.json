@@ -1,0 +1,76 @@
+{
+ "ciclo": "2026-12-25-manchas-da-ceia",
+ "conta": "lavae",
+ "formato": "carrossel",
+ "marca": "espuma",
+ "origem": "canva",
+ "pauta": "Manchas da ceia: mito ou verdade? 4 dúvidas comuns (esfregar com força, agir rápido, água quente, secar com mancha) — mito × verdade de Natal",
+ "fontes_fatos": [
+  "Esfregar espalha a mancha e danifica as fibras; tirar o excesso e pressionar de leve: pesquisa.md (Correio Braziliense, UAI)",
+  "Agir rápido: mancha fresca sai mais fácil: pesquisa.md (UAI, Gazeta SP)",
+  "Água quente pode fixar mancha de molho, café e sangue; começar com água fria pelo avesso: pesquisa.md (Tribuna PR, Correio Braziliense, UAI)",
+  "Calor da secadora pode fixar a mancha; conferir antes de secar: pesquisa.md (UAI, Catraca Livre)",
+  "Dosagem automática de Omo e Comfort, lavar 30 min, secar 45 min, aberto todos os dias inclusive feriados, endereço e horário: fatos-lavae.md"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "pilula": "você sabia?",
+   "titulo": "Manchas da ceia: mito ou verdade?",
+   "texto": "4 dúvidas comuns"
+  },
+  {
+   "tipo": "dica",
+   "n": 1,
+   "titulo": "Esfregar com força? Mito",
+   "texto": "Esfregar espalha a mancha e machuca as fibras. Tire o excesso com uma colher e pressione de leve com papel."
+  },
+  {
+   "tipo": "dica",
+   "n": 2,
+   "titulo": "Agir rápido? Verdade",
+   "texto": "Mancha fresca sai com mais facilidade. Se der, trate logo depois da ceia, com calma e sem deixar secar."
+  },
+  {
+   "tipo": "dica",
+   "n": 3,
+   "titulo": "Água quente tira tudo? Mito",
+   "texto": "Em molho, café ou sangue, o calor pode fixar a mancha. Comece com água fria, pelo avesso do tecido."
+  },
+  {
+   "tipo": "dica",
+   "n": 4,
+   "titulo": "Secar resolve o resto? Mito",
+   "texto": "O calor da secadora pode fixar o que sobrou. Confira a peça depois de lavar e, se precisar, trate de novo."
+  },
+  {
+   "tipo": "final",
+   "frase": "lavar ficou fácil!",
+   "chamada": "Salve este post e compartilhe 💙",
+   "rodape": "📍 Edifício Dom Center · Rua do Aririzal / Av. São Luís Rei de França · todos os dias, 6h30 à meia-noite"
+  }
+ ],
+ "legenda": "Sujou a roupa ou a toalha na ceia? Calma, dá para salvar 💙\n\n4 dúvidas comuns sobre manchas, mito ou verdade:\n\n🧽 Esfregar com força ajuda? Mito. Espalha a mancha e machuca as fibras. Tire o excesso com uma colher e pressione de leve com papel\n⏱️ Agir rápido faz diferença? Verdade. Mancha fresca sai com mais facilidade\n💧 Água quente tira tudo? Mito. Em molho, café ou sangue, o calor pode fixar a mancha. Comece com água fria, pelo avesso\n🔎 Secar resolve o resto? Mito. O calor da secadora pode fixar o que sobrou. Confira a peça antes e, se precisar, trate de novo\n\nDepois é só lavar: na Lavaê, o Omo e o Comfort entram com dosagem automática, a lavagem leva 30 minutos e a secagem 45. E estamos abertos todos os dias, inclusive feriados. 😉\n\n📍 Edifício Dom Center – Rua do Aririzal / Av. São Luís Rei de França\n🕕 Todos os dias, das 6h30 à meia-noite\n\nFeliz Natal! Salve para lembrar 💙",
+ "hashtags": [
+  "#lavanderia",
+  "#lavanderiaselfservice",
+  "#dicasdelavagem",
+  "#roupalimpa",
+  "#cuidadoscomaroupa",
+  "#manchas",
+  "#saoluis",
+  "#saoluisma",
+  "#lavanderiasaoluis",
+  "#lavae"
+ ],
+ "rotulo_ia": false,
+ "agendar_para": "2026-12-25T11:00",
+ "story_chamada": "story/chamada.jpg",
+ "automatico": true,
+ "canva": {
+  "feed": "DAHeryiV6B8",
+  "story": "DAHer5WwoxM",
+  "modelo": "DAHbdymvpHc"
+ },
+ "pendencias": []
+}

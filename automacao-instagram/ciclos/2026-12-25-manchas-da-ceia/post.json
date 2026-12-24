@@ -1,7 +1,7 @@
 {
  "ciclo": "2026-12-25-manchas-da-ceia",
  "conta": "lavae",
- "formato": "carrossel",
+ "formato": "reel",
  "marca": "espuma",
  "origem": "canva",
  "pauta": "Manchas da ceia: mito ou verdade? 4 dúvidas comuns (esfregar com força, agir rápido, água quente, secar com mancha) — mito × verdade de Natal",
@@ -72,5 +72,13 @@
   "story": "DAHer5WwoxM",
   "modelo": "DAHbdymvpHc"
  },
- "pendencias": []
+ "pendencias": [],
+ "video": "video.mp4",
+ "capa_ms": 6055,
+ "video_auto": {
+  "gerado_em": "2026-12-24T20:14:59-03:00",
+  "roteiro": "video/roteiro.json",
+  "duracao": 44.716,
+  "reserva": "post-carrossel.json (carrossel do Canva)"
+ }
 }
