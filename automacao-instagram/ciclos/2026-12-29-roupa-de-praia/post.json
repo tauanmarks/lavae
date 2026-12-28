@@ -1,0 +1,78 @@
+{
+ "ciclo": "2026-12-29-roupa-de-praia",
+ "conta": "lavae",
+ "formato": "carrossel",
+ "marca": "espuma",
+ "origem": "canva",
+ "pauta": "Voltou da praia? 4 cuidados com a roupa de praia (enxaguar logo, não torcer, secar à sombra, não guardar úmida) — dica prática de verão",
+ "fontes_fatos": [
+  "Enxaguar logo ao chegar da praia/piscina; sal, cloro e protetor danificam o elastano: pesquisa.md (DECO Proteste, Correio Braziliense, A Gazeta)",
+  "Não torcer; apertar a peça numa toalha seca: pesquisa.md (Correio Braziliense)",
+  "Secar à sombra em local arejado; sol desbota e resseca: pesquisa.md (DECO Proteste, Correio Braziliense, A Gazeta)",
+  "Não guardar úmida (cheiro e mofo): pesquisa.md (DECO Proteste, Correio Braziliense)",
+  "Biquíni/maiô: seguir a etiqueta, muitas pedem lavagem à mão: pesquisa.md (DECO Proteste)",
+  "Dosagem automática de Omo e Comfort, lavar 30 min + secar 45 min, endereço e horário: fatos-lavae.md"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "pilula": "dica lavaê",
+   "titulo": "Voltou da praia? Cuide da roupa",
+   "texto": "4 cuidados simples"
+  },
+  {
+   "tipo": "dica",
+   "n": 1,
+   "titulo": "Enxágue logo ao chegar",
+   "texto": "Sal, cloro e protetor solar danificam o elastano. Passe a peça em água fria assim que chegar da praia ou da piscina."
+  },
+  {
+   "tipo": "dica",
+   "n": 2,
+   "titulo": "Não torça com força",
+   "texto": "Torcer estraga o tecido e deforma o bojo. Para tirar o excesso de água, aperte a peça com cuidado dentro de uma toalha seca."
+  },
+  {
+   "tipo": "dica",
+   "n": 3,
+   "titulo": "Seque à sombra",
+   "texto": "O sol direto desbota a cor e resseca o tecido. Estenda a peça num lugar arejado, protegido do sol forte."
+  },
+  {
+   "tipo": "dica",
+   "n": 4,
+   "titulo": "Não guarde úmida",
+   "texto": "Peça guardada úmida pega cheiro ruim e mofo. Antes de guardar, confira se ela está bem seca."
+  },
+  {
+   "tipo": "final",
+   "frase": "lavar ficou fácil!",
+   "chamada": "Salve este post e compartilhe 💙",
+   "rodape": "📍 Edifício Dom Center · Rua do Aririzal / Av. São Luís Rei de França · todos os dias, 6h30 à meia-noite"
+  }
+ ],
+ "legenda": "Voltou da praia ou da piscina? Seu biquíni, maiô ou sunga agradecem um cuidadinho logo na chegada 🌊\n\nSal, cloro e protetor solar vão desgastando o tecido aos poucos. 4 cuidados simples:\n\n💧 Enxágue logo ao chegar: água fria tira o sal, o cloro e o protetor antes que estraguem o elastano\n🙌 Não torça com força: aperte a peça com cuidado dentro de uma toalha seca\n🌤️ Seque à sombra: o sol direto desbota a cor e resseca o tecido\n🧺 Não guarde úmida: peça guardada molhada pega cheiro ruim e mofo\n\nBiquíni e maiô: siga a etiqueta, muitas peças pedem lavagem à mão. Já as toalhas e as roupas do passeio podem vir para a Lavaê: lavar leva 30 min e secar, 45 min, e o Omo e o Comfort entram com dosagem automática. 😉\n\n📍 Edifício Dom Center – Rua do Aririzal / Av. São Luís Rei de França\n🕕 Todos os dias, das 6h30 à meia-noite\n\nSalve para lembrar 💙",
+ "hashtags": [
+  "#lavanderia",
+  "#lavanderiaselfservice",
+  "#dicasdelavagem",
+  "#roupalimpa",
+  "#cuidadoscomaroupa",
+  "#roupadepraia",
+  "#verao",
+  "#saoluis",
+  "#saoluisma",
+  "#lavanderiasaoluis",
+  "#lavae"
+ ],
+ "rotulo_ia": false,
+ "agendar_para": "2026-12-29T11:00",
+ "story_chamada": "story/chamada.jpg",
+ "automatico": true,
+ "canva": {
+  "feed": "DAHfD9r5TBE",
+  "story": "DAHfD8ZXNb8",
+  "modelo": "DAHbdymvpHc"
+ },
+ "pendencias": []
+}
