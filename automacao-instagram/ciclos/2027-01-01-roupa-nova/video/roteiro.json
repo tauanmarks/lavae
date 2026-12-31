@@ -1,0 +1,146 @@
+{
+ "paginas": [
+  {
+   "tipo": "capa",
+   "fala": "Comprou ou ganhou roupa nova? Veja por que vale lavar antes de usar, e como fazer isso do jeito certo.",
+   "selo": "você sabia?",
+   "titulo": [
+    {
+     "texto": "Roupa nova:",
+     "gatilho": "roupa"
+    },
+    {
+     "texto": "lavar antes?",
+     "destaque": true,
+     "gatilho": "lavar"
+    }
+   ],
+   "subtitulo": {
+    "texto": "4 dicas rápidas",
+    "gatilho": "jeito"
+   }
+  },
+  {
+   "tipo": "dica",
+   "fala": "Primeiro: a peça sai da fábrica com resíduos, como corantes e resinas, que podem irritar a pele. A primeira lavagem reduz bastante.",
+   "titulo": [
+    {
+     "texto": "Tira resíduos",
+     "gatilho": "resíduos"
+    },
+    {
+     "texto": "da fábrica",
+     "destaque": true,
+     "gatilho": "fábrica"
+    }
+   ],
+   "blocos": [
+    {
+     "tipo": "check",
+     "texto": "Corantes e resinas",
+     "gatilho": "corantes"
+    },
+    {
+     "tipo": "check",
+     "texto": "Podem irritar a pele",
+     "gatilho": "irritar"
+    },
+    {
+     "tipo": "selo",
+     "texto": "a 1ª lavagem ajuda",
+     "destaque": true,
+     "gatilho": "reduz"
+    }
+   ]
+  },
+  {
+   "tipo": "dica",
+   "fala": "Ela também passou por muitas mãos: no transporte, na loja e no provador, onde outras pessoas experimentaram.",
+   "titulo": [
+    {
+     "texto": "Passou por",
+     "gatilho": "passou"
+    },
+    {
+     "texto": "muitas mãos",
+     "destaque": true,
+     "gatilho": "mãos"
+    }
+   ],
+   "blocos": [
+    {
+     "tipo": "check",
+     "texto": "Transporte",
+     "gatilho": "transporte"
+    },
+    {
+     "tipo": "check",
+     "texto": "Loja",
+     "gatilho": "loja"
+    },
+    {
+     "tipo": "check",
+     "texto": "Provador",
+     "gatilho": "provador"
+    }
+   ]
+  },
+  {
+   "tipo": "dica",
+   "fala": "Na primeira vez, lave separado: peças escuras e coloridas podem soltar tinta. E vire do avesso antes de colocar na máquina.",
+   "titulo": [
+    {
+     "texto": "Na 1ª vez,",
+     "gatilho": "primeira"
+    },
+    {
+     "texto": "lave separado",
+     "destaque": true,
+     "gatilho": "separado"
+    }
+   ],
+   "blocos": [
+    {
+     "tipo": "selo",
+     "texto": "escuras e coloridas",
+     "gatilho": "escuras"
+    },
+    {
+     "tipo": "check",
+     "texto": "Do avesso",
+     "gatilho": "avesso"
+    }
+   ]
+  },
+  {
+   "tipo": "dica",
+   "fala": "E comece pela etiqueta: ela mostra como lavar e secar. Roupas íntimas e peças para pele sensível pedem atenção especial.",
+   "titulo": [
+    {
+     "texto": "Comece pela",
+     "gatilho": "comece"
+    },
+    {
+     "texto": "etiqueta",
+     "destaque": true,
+     "gatilho": "etiqueta"
+    }
+   ],
+   "blocos": [
+    {
+     "tipo": "apoio",
+     "texto": "Ela mostra como lavar e secar.",
+     "gatilho": "mostra"
+    },
+    {
+     "tipo": "check",
+     "texto": "Íntimas e pele sensível",
+     "gatilho": "íntimas"
+    }
+   ]
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}
