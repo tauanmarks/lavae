@@ -1,7 +1,7 @@
 {
  "ciclo": "2027-01-01-roupa-nova",
  "conta": "lavae",
- "formato": "carrossel",
+ "formato": "reel",
  "marca": "espuma",
  "origem": "canva",
  "pauta": "Roupa nova: lavar antes de usar? 4 dicas rápidas (resíduos da fábrica, muitas mãos, 1ª lavagem separada, etiqueta) — você sabia? / dica prática de começo de ano",
@@ -72,5 +72,13 @@
   "story": "DAHfV4vLrQc",
   "modelo": "DAHbdymvpHc"
  },
- "pendencias": []
+ "pendencias": [],
+ "video": "video.mp4",
+ "capa_ms": 6667,
+ "video_auto": {
+  "gerado_em": "2026-12-31T20:16:53-03:00",
+  "roteiro": "video/roteiro.json",
+  "duracao": 48.453,
+  "reserva": "post-carrossel.json (carrossel do Canva)"
+ }
 }

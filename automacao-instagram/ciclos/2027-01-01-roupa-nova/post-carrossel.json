@@ -1,0 +1,76 @@
+{
+ "ciclo": "2027-01-01-roupa-nova",
+ "conta": "lavae",
+ "formato": "carrossel",
+ "marca": "espuma",
+ "origem": "canva",
+ "pauta": "Roupa nova: lavar antes de usar? 4 dicas rápidas (resíduos da fábrica, muitas mãos, 1ª lavagem separada, etiqueta) — você sabia? / dica prática de começo de ano",
+ "fontes_fatos": [
+  "Resíduos da fabricação (corantes, fixadores, resinas) podem irritar a pele; a 1ª lavagem reduz bem: pesquisa.md (Correio Braziliense, Tribuna de Minas, Jovem Pan)",
+  "Transporte, loja e provador: a peça é manuseada e experimentada por várias pessoas: pesquisa.md (Correio Braziliense, Tribuna de Minas, Jovem Pan)",
+  "Peças escuras/coloridas novas podem soltar tinta: lavar separado na 1ª vez e do avesso: pesquisa.md (Correio Braziliense CB Radar)",
+  "Conferir a etiqueta; atenção a roupas íntimas e de quem tem pele sensível: pesquisa.md (Jovem Pan, Tribuna de Minas)",
+  "Dosagem automática de Omo e Comfort, lavar 30 min, secar 45 min, aberto todos os dias inclusive feriados, endereço e horário: fatos-lavae.md"
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "pilula": "você sabia?",
+   "titulo": "Roupa nova: lavar antes de usar?",
+   "texto": "4 dicas rápidas"
+  },
+  {
+   "tipo": "dica",
+   "n": 1,
+   "titulo": "Tira resíduos da fábrica",
+   "texto": "Corantes, fixadores e resinas podem ficar no tecido e irritar a pele. A primeira lavagem reduz bem esses resíduos."
+  },
+  {
+   "tipo": "dica",
+   "n": 2,
+   "titulo": "Passou por muitas mãos",
+   "texto": "No transporte, na loja e no provador, a peça junta poeira e é tocada e experimentada por várias pessoas."
+  },
+  {
+   "tipo": "dica",
+   "n": 3,
+   "titulo": "Na 1ª vez, lave separado",
+   "texto": "Peças escuras e coloridas podem soltar tinta nas primeiras lavagens. Lave separadas e do avesso."
+  },
+  {
+   "tipo": "dica",
+   "n": 4,
+   "titulo": "Comece pela etiqueta",
+   "texto": "Ela mostra como lavar e secar. Roupas íntimas e peças para pele sensível pedem atenção especial."
+  },
+  {
+   "tipo": "final",
+   "frase": "lavar ficou fácil!",
+   "chamada": "Salve este post e compartilhe 💙",
+   "rodape": "📍 Edifício Dom Center · Rua do Aririzal / Av. São Luís Rei de França · todos os dias, 6h30 à meia-noite"
+  }
+ ],
+ "legenda": "Ganhou ou comprou roupa nova para começar o ano? Antes de estrear, vale uma lavada 💙\n\n4 dicas rápidas:\n\n🧪 Tira resíduos da fábrica: corantes, fixadores e resinas podem ficar no tecido e irritar a pele. A primeira lavagem reduz bem esses resíduos\n🛍️ Passou por muitas mãos: transporte, loja e provador, onde outras pessoas experimentaram a peça\n🎨 Na 1ª vez, lave separado: peças escuras e coloridas podem soltar tinta nas primeiras lavagens. Vire do avesso\n🏷️ Comece pela etiqueta: ela mostra como lavar e secar. Roupas íntimas e peças para pele sensível pedem atenção especial\n\nNa Lavaê você não precisa levar nada: o Omo e o Comfort entram com dosagem automática, a lavagem leva 30 minutos e a secagem 45. E abrimos todos os dias, inclusive hoje, feriado. 😉\n\n📍 Edifício Dom Center – Rua do Aririzal / Av. São Luís Rei de França\n🕕 Todos os dias, das 6h30 à meia-noite\n\nFeliz Ano Novo! Salve para lembrar 💙",
+ "hashtags": [
+  "#lavanderia",
+  "#lavanderiaselfservice",
+  "#dicasdelavagem",
+  "#roupalimpa",
+  "#cuidadoscomaroupa",
+  "#roupanova",
+  "#saoluis",
+  "#saoluisma",
+  "#lavanderiasaoluis",
+  "#lavae"
+ ],
+ "rotulo_ia": false,
+ "agendar_para": "2027-01-01T11:00",
+ "story_chamada": "story/chamada.jpg",
+ "automatico": true,
+ "canva": {
+  "feed": "DAHfV3ZGmdo",
+  "story": "DAHfV4vLrQc",
+  "modelo": "DAHbdymvpHc"
+ },
+ "pendencias": []
+}
